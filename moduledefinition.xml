@@ -17,8 +17,8 @@
     <webruleset name="frontend" title="Chrome Devtools Frontend">
       <webrule path="/" match="initial">
         <csp policy="default-src 'self' ws: wss: data:; style-src 'self' 'unsafe-inline'" />
+        <tryfolder path="web/front_end.substitutes" />
         <tryfolder path="web/front_end" />
-        <tryfile path="web/front_end/js_app.html" />
       </webrule>
       <!-- <csp policy="frame-ancestors 'self'" /> -->
     </webruleset>
