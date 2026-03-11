@@ -17,7 +17,7 @@ git config --global core.filemode false
 
 git clone --depth 1 https://chromium.googlesource.com/chromium/tools/depot_tools.git
 PATH=$PWD/depot_tools:$PATH
-depot_tools/fetch devtools-frontend
+depot_tools/fetch --no-history devtools-frontend
 cd devtools-frontend
 npm run build
 
